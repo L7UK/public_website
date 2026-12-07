@@ -7,7 +7,6 @@
 - [CREST Penetration Testing](https://layer7.uk/services/penetration-testing/): CREST accredited for penetration testing and vulnerability assessment, delivered by in-house testers, with a free retest. Serving the North East and the wider UK. A focused web application or infrastructure test typically starts from £5,000 + VAT.
 - [CREST Vulnerability Assessment](https://layer7.uk/services/vulnerability-assessment/): CREST-accredited vulnerability assessment of external and internal infrastructure, cloud platforms and web applications, with risk-rated findings and remediation guidance. Explains when to choose a vulnerability assessment, a penetration test or continuous vulnerability management.
 - [Penetration Testing in Newcastle and the North East](https://layer7.uk/north-east/penetration-testing/): CREST-accredited penetration testing from a North East based firm, on site across Newcastle, Gateshead, Sunderland, County Durham, Teesside and Northumberland, or remote.
-- [Cyber Essentials in Newcastle and the North East](https://layer7.uk/north-east/cyber-essentials/): Cyber Essentials and Cyber Essentials Plus from a North East based IASME certification body since 2014, with Plus audits on site across Newcastle, Gateshead, Sunderland, County Durham, Teesside and Northumberland, or remote. Cyber Essentials Plus from £1,120 + VAT including basic Cyber Essentials.
 
 ## Sectors
 - [Public & Private Sector](https://layer7.uk/sectors/): government-grade security across UK public and private sectors; G-Cloud 14, DOS 7, CCS frameworks.
